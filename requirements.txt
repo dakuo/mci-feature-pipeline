@@ -1,0 +1,28 @@
+# MCI Feature Extraction Pipeline - Dependencies
+# Install: pip install -r requirements.txt
+# Then:    python -m spacy download en_core_web_trf
+
+# ── Audio / Transcription ──────────────────────────
+mlx-whisper>=0.4.0            # Apple-Silicon-optimized Whisper (primary)
+faster-whisper>=1.0.0         # CPU/CUDA fallback transcription
+pyannote.audio>=3.1           # Speaker diarization (requires HF token)
+
+# ── NLP ────────────────────────────────────────────
+spacy>=3.7
+spacy-transformers>=1.3       # for en_core_web_trf model
+textstat>=0.7                 # readability metrics
+
+# ── Video / Vision ─────────────────────────────────
+opencv-python-headless>=4.8
+mediapipe>=0.10.9
+deepface>=0.0.89              # facial emotion recognition
+tf-keras                      # deepface backend
+
+# ── Core ───────────────────────────────────────────
+torch>=2.0
+torchaudio>=2.0
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+tqdm>=4.65
+pyyaml>=6.0
